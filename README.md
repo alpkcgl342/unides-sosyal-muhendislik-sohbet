@@ -10,7 +10,7 @@
 | **Süre** | 5–7 dakika |
 | **Zorluk** | Orta |
 | **Hedeflenen kazanım** | Tek kullanımlık doğrulama kodlarının (OTP/2FA) asla kimseyle paylaşılmaması ve sosyal mühendislik manipülasyonlarına karşı duruş. |
-| **Sorumlu** | _(doldurulacak)_ |
+| **Sorumlu** | _İrem Karabıyık_ |
 | **Son teslim** | 15 Ocak 2027 |
 
 Detaylı görev tanımı: [docs/gorev-tanimi.pdf](docs/gorev-tanimi.pdf)
